@@ -1,0 +1,126 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 830 485] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 3608 >>
+stream
+0.11 0.16 0.29 rg
+BT /F2 25 Tf 1 0 0 1 40 458 Tm (Comfort | Product database) Tj ET
+BT /F1 11 Tf 1 0 0 1 40 433 Tm (Entity relationships generated from SQLite schema metadata) Tj ET
+0.82 0.87 1 rg
+40 381 205 24 re f
+0.21 0.36 0.74 RG 1.1 w
+40 321 205 84 re S
+0.11 0.16 0.29 rg
+BT /F2 12 Tf 1 0 0 1 50 389 Tm (product_type) Tj ET
+BT /F1 10 Tf 1 0 0 1 50 365 Tm (product_type_id) Tj ET
+BT /F2 9 Tf 1 0 0 1 193 365 Tm (PK) Tj ET
+BT /F1 10 Tf 1 0 0 1 50 348 Tm (name) Tj ET
+BT /F2 9 Tf 1 0 0 1 193 348 Tm (UQ) Tj ET
+BT /F1 10 Tf 1 0 0 1 50 331 Tm (coefficient) Tj ET
+BT /F2 9 Tf 1 0 0 1 193 331 Tm () Tj ET
+0.82 0.87 1 rg
+40 223 205 24 re f
+0.21 0.36 0.74 RG 1.1 w
+40 163 205 84 re S
+0.11 0.16 0.29 rg
+BT /F2 12 Tf 1 0 0 1 50 231 Tm (material_type) Tj ET
+BT /F1 10 Tf 1 0 0 1 50 207 Tm (material_type_id) Tj ET
+BT /F2 9 Tf 1 0 0 1 193 207 Tm (PK) Tj ET
+BT /F1 10 Tf 1 0 0 1 50 190 Tm (name) Tj ET
+BT /F2 9 Tf 1 0 0 1 193 190 Tm (UQ) Tj ET
+BT /F1 10 Tf 1 0 0 1 50 173 Tm (loss_fraction) Tj ET
+BT /F2 9 Tf 1 0 0 1 193 173 Tm () Tj ET
+0.82 0.87 1 rg
+310 366 205 24 re f
+0.21 0.36 0.74 RG 1.1 w
+310 255 205 135 re S
+0.11 0.16 0.29 rg
+BT /F2 12 Tf 1 0 0 1 320 374 Tm (product) Tj ET
+BT /F1 10 Tf 1 0 0 1 320 350 Tm (product_id) Tj ET
+BT /F2 9 Tf 1 0 0 1 463 350 Tm (PK) Tj ET
+BT /F1 10 Tf 1 0 0 1 320 333 Tm (article) Tj ET
+BT /F2 9 Tf 1 0 0 1 463 333 Tm () Tj ET
+BT /F1 10 Tf 1 0 0 1 320 316 Tm (product_type_id) Tj ET
+BT /F2 9 Tf 1 0 0 1 463 316 Tm (FK) Tj ET
+BT /F1 10 Tf 1 0 0 1 320 299 Tm (name) Tj ET
+BT /F2 9 Tf 1 0 0 1 463 299 Tm () Tj ET
+BT /F1 10 Tf 1 0 0 1 320 282 Tm (partner_price_cents) Tj ET
+BT /F2 9 Tf 1 0 0 1 463 282 Tm () Tj ET
+BT /F1 10 Tf 1 0 0 1 320 265 Tm (material_type_id) Tj ET
+BT /F2 9 Tf 1 0 0 1 463 265 Tm (FK) Tj ET
+0.82 0.87 1 rg
+580 341 210 24 re f
+0.21 0.36 0.74 RG 1.1 w
+580 281 210 84 re S
+0.11 0.16 0.29 rg
+BT /F2 12 Tf 1 0 0 1 590 349 Tm (product_workshop) Tj ET
+BT /F1 10 Tf 1 0 0 1 590 325 Tm (product_id) Tj ET
+BT /F2 9 Tf 1 0 0 1 738 325 Tm (PK1 / FK) Tj ET
+BT /F1 10 Tf 1 0 0 1 590 308 Tm (workshop_id) Tj ET
+BT /F2 9 Tf 1 0 0 1 738 308 Tm (PK2 / FK) Tj ET
+BT /F1 10 Tf 1 0 0 1 590 291 Tm (duration_minutes) Tj ET
+BT /F2 9 Tf 1 0 0 1 738 291 Tm () Tj ET
+0.82 0.87 1 rg
+580 181 210 24 re f
+0.21 0.36 0.74 RG 1.1 w
+580 104 210 101 re S
+0.11 0.16 0.29 rg
+BT /F2 12 Tf 1 0 0 1 590 189 Tm (workshop) Tj ET
+BT /F1 10 Tf 1 0 0 1 590 165 Tm (workshop_id) Tj ET
+BT /F2 9 Tf 1 0 0 1 738 165 Tm (PK) Tj ET
+BT /F1 10 Tf 1 0 0 1 590 148 Tm (name) Tj ET
+BT /F2 9 Tf 1 0 0 1 738 148 Tm (UQ) Tj ET
+BT /F1 10 Tf 1 0 0 1 590 131 Tm (category) Tj ET
+BT /F2 9 Tf 1 0 0 1 738 131 Tm () Tj ET
+BT /F1 10 Tf 1 0 0 1 590 114 Tm (worker_count) Tj ET
+BT /F2 9 Tf 1 0 0 1 738 114 Tm () Tj ET
+0.21 0.36 0.74 RG 1.1 w
+245 352 m 310 352 l S
+BT /F2 9 Tf 1 0 0 1 254 358 Tm (1) Tj ET
+BT /F2 9 Tf 1 0 0 1 291 358 Tm (0..*) Tj ET
+0.21 0.36 0.74 RG 1.1 w
+245 214 m 277 214 l 277 259 l 310 259 l S
+BT /F2 9 Tf 1 0 0 1 254 218 Tm (1) Tj ET
+BT /F2 9 Tf 1 0 0 1 291 265 Tm (0..*) Tj ET
+0.21 0.36 0.74 RG 1.1 w
+515 315 m 580 315 l S
+BT /F2 9 Tf 1 0 0 1 523 321 Tm (1) Tj ET
+BT /F2 9 Tf 1 0 0 1 561 321 Tm (0..*) Tj ET
+0.21 0.36 0.74 RG 1.1 w
+685 205 m 685 281 l S
+BT /F2 9 Tf 1 0 0 1 692 214 Tm (1) Tj ET
+BT /F2 9 Tf 1 0 0 1 692 268 Tm (0..*) Tj ET
+0.82 0.87 1 RG 1 w 40 89 m 790 89 l S
+BT /F1 10 Tf 1 0 0 1 40 66 Tm (PK = primary key; FK = foreign key; UQ = unique. PK1 + PK2 = composite key.) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 45 Tm (Each child references one parent per link. Article is not unique.) Tj ET
+BT /F1 10 Tf 1 0 0 1 40 24 Tm (The product_catalog view derives total minutes; the total is not stored.) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000321 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4055
+%%EOF
